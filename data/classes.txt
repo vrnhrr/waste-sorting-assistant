@@ -1,0 +1,2 @@
+# One class name per line, in model output order. Lines starting with # are ignored.
+# Filled in by Anika once classes are agreed. Include the reject class (e.g. "other").

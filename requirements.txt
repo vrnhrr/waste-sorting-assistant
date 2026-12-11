@@ -1,0 +1,8 @@
+torch
+torchvision
+onnx
+onnxruntime
+gradio>=5
+numpy
+pillow
+scikit-learn

@@ -1,0 +1,5 @@
+{
+  "model_path": "models/model.onnx",
+  "threshold": 0.5,
+  "reject_class": "other"
+}
