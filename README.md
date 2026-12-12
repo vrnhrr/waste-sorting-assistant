@@ -28,6 +28,10 @@ source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
+## Dataset access
+
+See [data/README.md](data/README.md), [class definitions](docs/class_definitions.md) and [photo protocol](docs/photo_protocol.md). The public repository contains code and non-sensitive documentation; the frozen image dataset and detailed metadata/splits must be obtained through authorized private team storage. Existing tracked CSV files are header-only templates; keep personal data and actual manifests out of public commits. Do not publish shared student photographs without permission. Dataset version, authorized access instructions and final statistics are pending freeze.
+
 ## Train
 
 All runs use fixed seeds (`SEED` in `src/config.py`, plus `--seed` per run).
@@ -63,4 +67,4 @@ Open http://127.0.0.1:7860 in a browser.
 
 ## AI coding assistant use
 
-TODO: disclose any AI coding assistant use here.
+Anika used ChatGPT and Codex to assist with planning and drafting dataset documentation, proposing image labels, and batch renaming and organization. AI assistance is also planned for metadata recovery, duplicate grouping and dataset-splitting automation. Human label verification, final dataset validation and measured outcomes remain the team's responsibility. The team should update this disclosure with the actual completed assistance and any additional model/deployment work before submission.

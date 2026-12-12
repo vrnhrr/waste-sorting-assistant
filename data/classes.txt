@@ -1,2 +1,9 @@
-# One class name per line, in model output order. Lines starting with # are ignored.
-# Filled in by Anika once classes are agreed. Include the reject class (e.g. "other").
+# One class per line, in model output order. "other" is the reject class.
+paper
+plastic
+metal
+glass
+electronics
+organic
+municipal
+other

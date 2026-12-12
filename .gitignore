@@ -6,3 +6,24 @@ venv/
 checkpoints/*.pt
 models/*_prep.onnx
 .gradio/
+
+# Student images and local/private dataset records. Keep directory placeholders.
+/data/images/*
+!/data/images/.gitkeep
+/data/stress/*
+!/data/stress/.gitkeep
+/data/private/
+/data/Online_Images/
+/data/Shared_Upload/
+/data/Private_Review/
+/data/Stress_Candidates/
+/data/Label_Review_50/
+/data/metadata.csv
+/data/splits.csv
+/data/*.zip
+/data/*.csv
+!/data/.gitkeep
+# Never commit credentials or local environment files.
+.env
+.env.*
+!.env.example
