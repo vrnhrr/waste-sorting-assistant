@@ -1,0 +1,11 @@
+{
+    "problem": "Weak generalization and sensitivity to visual appearance and image conditions.",
+    "attempted_fix": "Training-time data augmentation using horizontal flipping, random rotation and color jitter.",
+    "reference_model": "Frozen ResNet18",
+    "improved_model": "Frozen ResNet18 with data augmentation",
+    "reference_mean_val_macro_f1": 0.2837883382012553,
+    "improved_mean_val_macro_f1": 0.35884985892857074,
+    "evaluated_before_final_test": true,
+    "conclusion": "Augmentation improved mean validation macro-F1 across three seeds. However, the final test performance remained limited.",
+    "absolute_f1_improvement": 0.07506152072731542
+}

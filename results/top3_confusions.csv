@@ -1,0 +1,4 @@
+true_class,predicted_class,count
+glass,plastic,16
+other,paper,14
+electronics,plastic,12

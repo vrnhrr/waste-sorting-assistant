@@ -1,0 +1,4 @@
+experiment,seeds,mean_f1_improvement,std_f1_improvement,verdict,change,hypothesis
+ablation_augmentation,3,0.07506152072731546,0.035523029304627675,Hypothesis supported on average,Enable data augmentation,Augmentation improves validation macro-F1 by reducing sensitivity to image conditions.
+ablation_scheduler,3,-0.003438941982521796,0.01249312614956744,Hypothesis not supported on average,Enable cosine learning-rate scheduler,Gradually reducing the learning rate improves validation macro-F1.
+ablation_weight_decay,3,0.0,0.0,Hypothesis not supported on average,Weight decay from 0.0001 to 0.01,Stronger regularization reduces overfitting and improves validation macro-F1.

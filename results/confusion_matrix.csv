@@ -1,0 +1,9 @@
+,paper,plastic,metal,glass,electronics,organic,municipal,other
+paper,13,0,3,0,0,0,0,0
+plastic,9,16,2,0,0,0,0,0
+metal,0,0,0,0,9,0,0,5
+glass,0,16,4,0,2,0,0,1
+electronics,9,12,7,0,12,0,0,4
+organic,1,1,0,0,0,5,0,1
+municipal,1,1,0,0,0,0,0,1
+other,14,10,6,0,0,3,0,5

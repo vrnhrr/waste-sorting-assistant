@@ -1,0 +1,7 @@
+category,count,percentage
+class_ambiguity,33,30.84
+material_confusion,31,28.97
+object_recognition_failure,26,24.3
+multiple_objects,10,9.35
+background_interference,4,3.74
+image_quality,3,2.8

@@ -1,0 +1,13 @@
+member,task,description,artifact,hours
+Kevser,Baseline CNN,Implemented and trained CNN from scratch,results/multiseed_summary.csv,
+Kevser,Transfer learning,Trained frozen and partially fine-tuned ResNet18,experiments/experiment_log.csv,
+Kevser,Ablation studies,"Evaluated augmentation, weight decay and scheduler",results/ablation_multiseed_summary.csv,
+Kevser,Reproducibility,Repeated main experiments using three seeds,results/multiseed_summary.csv,
+Kevser,Model improvement,Investigated alternative training strategies,results/improvement_v2/experiment_log.csv,
+Kevser,Model selection,Selected updated checkpoint using validation macro-F1,results/improvement_v2/model_selection.json,
+Kevser,Test evaluation,"Calculated accuracy, macro-F1 and per-class metrics",results/improvement_v2/classification_report.csv,
+Kevser,Stress evaluation,Evaluated model on 53 stress images,results/improvement_v2/stress_metrics.json,
+Kevser,Grad-CAM,Analyzed 10 correct and 10 incorrect predictions,results/improvement_v2/gradcam_summary.csv,
+Kevser,Error analysis,Categorized all 107 incorrect test predictions,results/improvement_v2/error_category_summary.csv,
+Kevser,Deployment handover,Prepared checkpoint and verified inference,Darya_Handover_Updated.zip,
+Kevser,Documentation,Prepared model card and experimental documentation,docs/model_card_kevser.md,

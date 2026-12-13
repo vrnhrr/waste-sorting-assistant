@@ -1,0 +1,36 @@
+{
+    "architecture": "resnet18",
+    "experiment": "domain_balanced_extended",
+    "dataset": "Full",
+    "seed": 2026,
+    "selection_metric": "validation_macro_f1",
+    "validation_accuracy": 0.5794,
+    "validation_macro_f1": 0.4279,
+    "mean_validation_accuracy": 0.5296,
+    "mean_validation_macro_f1": 0.3991,
+    "test_accuracy": 0.3815,
+    "test_macro_f1": 0.3367,
+    "stress_accuracy": 0.3396,
+    "stress_macro_f1": 0.3092,
+    "image_size": 224,
+    "classes": [
+        "paper",
+        "plastic",
+        "metal",
+        "glass",
+        "electronics",
+        "organic",
+        "municipal",
+        "other"
+    ],
+    "normalization_mean": [
+        0.485,
+        0.456,
+        0.406
+    ],
+    "normalization_std": [
+        0.229,
+        0.224,
+        0.225
+    ]
+}

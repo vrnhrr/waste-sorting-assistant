@@ -1,0 +1,4 @@
+experiment,change,hypothesis
+ablation_augmentation,Enable data augmentation,Augmentation improves validation macro-F1 by reducing sensitivity to image conditions.
+ablation_weight_decay,Weight decay from 0.0001 to 0.01,Stronger regularization reduces overfitting and improves validation macro-F1.
+ablation_scheduler,Enable cosine learning-rate scheduler,Gradually reducing the learning rate improves validation macro-F1.

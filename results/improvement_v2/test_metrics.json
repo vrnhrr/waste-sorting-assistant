@@ -1,0 +1,12 @@
+{
+    "model": "domain_balanced_extended",
+    "seed": 2026,
+    "evaluation_type": "follow_up_test",
+    "test_images": 173,
+    "validation_accuracy": 0.5794392523364486,
+    "validation_macro_f1": 0.42792329723592115,
+    "test_accuracy": 0.3815028901734104,
+    "test_macro_f1": 0.3367465934316938,
+    "correct_predictions": 66,
+    "incorrect_predictions": 107
+}

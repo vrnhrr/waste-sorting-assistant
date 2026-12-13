@@ -1,0 +1,14 @@
+Grad-CAM analysis was conducted on 10 correct and
+10 incorrect test predictions.
+
+The model generally attends to relevant waste objects.
+However, incorrect predictions frequently occur even
+when attention is concentrated on the object itself.
+
+This suggests that material similarity, class ambiguity,
+and insufficiently discriminative features contribute
+to classification errors. Background dependence is
+also visible in several examples.
+
+The attention categories were assigned through
+qualitative visual inspection.

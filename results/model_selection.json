@@ -1,0 +1,20 @@
+{
+    "configuration": "ablation_augmentation",
+    "architecture": "resnet18",
+    "seed": 2026,
+    "validation_accuracy": 0.5233644859813084,
+    "validation_macro_f1": 0.3745304940157881,
+    "selection_criterion": "Highest mean validation macro-F1, then highest individual validation macro-F1",
+    "original_checkpoint": "ablation_augmentation_seed2026.pt",
+    "final_checkpoint": "final_model.pt",
+    "classes": [
+        "paper",
+        "plastic",
+        "metal",
+        "glass",
+        "electronics",
+        "organic",
+        "municipal",
+        "other"
+    ]
+}

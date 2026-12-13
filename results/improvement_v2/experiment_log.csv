@@ -1,0 +1,9 @@
+experiment,architecture,seed,epochs,learning_rate,batch_size,pretrained,augmentation,frozen,fine_tuning,weight_decay,scheduler,init_checkpoint,val_accuracy,val_macro_f1,training_seconds,checkpoint,loss_weighting
+weighted_augmentation,resnet18,42,5,0.001,64,True,True,True,False,0.0001,False,,0.4672897196261682,0.3533075585707165,157.75,weighted_augmentation_seed42.pt,inverse_sqrt_frequency
+finetuned_augmentation_v2,resnet18,42,5,3e-05,64,False,True,False,True,0.0001,False,/content/drive/MyDrive/Kevser_DL_Results/checkpoints/ablation_augmentation_seed42.pt,0.4953271028037383,0.3494686297771597,152.17,finetuned_augmentation_v2_seed42.pt
+student_only_augmentation,resnet18,42,15,0.001,64,True,True,True,False,0.0001,False,,0.3364485981308411,0.11695055773289117,184.44,student_only_augmentation_seed42.pt
+efficientnet_augmentation,efficientnet_b0,42,5,0.001,64,True,True,True,False,0.0001,False,,0.45794392523364486,0.26002164502164504,150.81,efficientnet_augmentation_seed42.pt
+domain_balanced_augmentation,resnet18,42,5,0.001,64,True,True,True,False,0.0001,False,,0.5327102803738317,0.3883223684210526,260.9,domain_balanced_augmentation_seed42.pt
+domain_balanced_extended,resnet18,42,12,0.001,64,True,True,True,False,0.0001,False,,0.5327102803738317,0.3945014644245821,616.98,domain_balanced_extended_seed42.pt
+domain_balanced_extended,resnet18,123,7,0.001,64,True,True,True,False,0.0001,False,,0.4766355140186916,0.3747481781951152,353.07,domain_balanced_extended_seed123.pt
+domain_balanced_extended,resnet18,2026,8,0.001,64,True,True,True,False,0.0001,False,,0.5794392523364486,0.42792329723592115,406.0,domain_balanced_extended_seed2026.pt

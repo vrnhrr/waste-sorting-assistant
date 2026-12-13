@@ -1,0 +1,7 @@
+error_category,count,percentage
+material_confusion,41,33.60655737704918
+class_ambiguity,39,31.967213114754102
+multiple_objects,17,13.934426229508196
+unclear_cause,11,9.01639344262295
+background_interference,9,7.377049180327869
+image_quality,5,4.098360655737705

@@ -1,0 +1,9 @@
+{
+    "model": "domain_balanced_extended",
+    "seed": 2026,
+    "stress_images": 53,
+    "stress_accuracy": 0.33962264150943394,
+    "stress_macro_f1": 0.30923311290159117,
+    "correct_predictions": 18,
+    "incorrect_predictions": 35
+}
