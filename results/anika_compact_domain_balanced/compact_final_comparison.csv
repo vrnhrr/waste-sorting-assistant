@@ -1,0 +1,4 @@
+experiment,architecture,seed,epochs,learning_rate,batch_size,pretrained,augmentation,frozen,fine_tuning,weight_decay,scheduler,init_checkpoint,val_accuracy,val_macro_f1,training_seconds,checkpoint
+compact_domain_balanced_extended,resnet18,42,9,0.001,64,True,True,True,False,0.0001,False,,0.5046728971962616,0.3975207577950127,510.89,compact_domain_balanced_extended_seed42.pt
+compact_domain_balanced_extended,resnet18,123,11,0.001,64,True,True,True,False,0.0001,False,,0.5233644859813084,0.411030292706132,622.86,compact_domain_balanced_extended_seed123.pt
+compact_domain_balanced_extended,resnet18,2026,14,0.001,64,True,True,True,False,0.0001,False,,0.5327102803738317,0.4195287644082824,796.27,compact_domain_balanced_extended_seed2026.pt
