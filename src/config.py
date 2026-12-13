@@ -2,10 +2,11 @@
 in training, evaluation, export and the app."""
 
 from pathlib import Path
+import os
 
 ROOT = Path(__file__).resolve().parent.parent
 
-DATA_DIR = ROOT / "data"
+DATA_DIR = Path(os.environ["WASTE_DATA_DIR"]).expanduser().resolve() if os.environ.get("WASTE_DATA_DIR") else ROOT / "data"
 IMAGES_DIR = DATA_DIR / "images"
 STRESS_DIR = DATA_DIR / "stress"
 CLASSES_FILE = DATA_DIR / "classes.txt"
