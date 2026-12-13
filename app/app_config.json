@@ -1,5 +1,5 @@
 {
-  "model_path": "models/model.onnx",
+  "model_path": "models/model_int8.onnx",
   "threshold": 0.5,
   "reject_class": "other"
 }

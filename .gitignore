@@ -6,3 +6,7 @@ venv/
 checkpoints/*.pt
 models/*_prep.onnx
 .gradio/
+
+# Private dataset: never commit photos
+data/full/
+data/stress_set/
