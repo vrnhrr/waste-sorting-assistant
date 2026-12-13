@@ -1,0 +1,2 @@
+experiment,selected_seed,validation_accuracy,validation_macro_f1,test_accuracy,test_macro_f1,test_samples,correct_predictions,incorrect_predictions,evaluation_type
+compact_domain_balanced_extended,2026,0.5327102803738317,0.4195287644082824,0.3583815028901734,0.3534427428751613,173,62,111,Previously examined test set
